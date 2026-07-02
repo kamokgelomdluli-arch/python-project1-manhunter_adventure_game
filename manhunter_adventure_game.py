@@ -1,3 +1,8 @@
+# Author: kamokgelo ashley
+# Date: 2026/2/7
+# Description: Manhunter Adventure Game - original work
+
+
 print('welcome to MAN_HUNTER adventure game')
 print('before you start please know this, you should choose options based on how they are provided to you')
 print('if an option provided is in capital letters your input must also be in capital letters')
