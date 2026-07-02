@@ -1,2 +1,7 @@
 # python-project1-manhunter_adventure_game
-"A text-based adventure game built in Python where you escape wolves."
+manhunter adventure game is a mini python project that runs on vs_code terminal, it is built up on functions and conditions
+## What I Learned
+- Functions
+- If/elif statements
+- User input handling
+- Game logic and branching paths
